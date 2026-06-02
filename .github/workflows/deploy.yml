@@ -28,6 +28,9 @@ jobs:
       - uses: flatironinstitute/numbl/.github/actions/build-site@main
         with:
           project-dir: .
+          # Build numbl from the main branch (development version) rather than
+          # the published npm release
+          numbl-ref: main
 
   deploy:
     needs: build
